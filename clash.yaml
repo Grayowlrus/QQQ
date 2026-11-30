@@ -1,24 +1,9 @@
-# Обновлено: 2026-11-30 02:49 UTC
+# Обновлено: 2026-11-30 12:48 UTC
 # Всего в источнике: 22
 # Живых серверов: 20
 # Источник: 26.txt
 
 proxies:
-- name: 🇸🇬105Mb | Akamai Connected Cloud
-  type: vless
-  server: 199.181.197.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: speed.dulacloud.store
-  network: ws
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
 - name: 🇩🇪180Mb | Ultahost
   type: vless
   server: 45.135.235.255
@@ -34,6 +19,34 @@ proxies:
     path: /
     headers:
       Host: worker3.jegakey970.workers.dev
+- name: 🇸🇬103Mb | EN Technologies Pte
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 🇸🇬105Mb | Akamai Connected Cloud
+  type: vless
+  server: 199.181.197.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: speed.dulacloud.store
+  network: ws
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
 - name: 🇸🇬76Mb | Akamai Connected Cloud
   type: vless
   server: 141.11.202.7
@@ -49,19 +62,6 @@ proxies:
     path: /dula?Telegram-WangCai2
     headers:
       Host: speed.dulacloud.store
-- name: 🇸🇬103Mb | EN Technologies Pte
-  type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg-vless-ws.bypass.id
 - name: 🇩🇪64Mb | Ilia Baikov
   type: vless
   server: 185.18.250.2
@@ -125,15 +125,6 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: wargaming.net
-- name: 🇵🇱184Mb | FDCserversnet
-  type: vless
-  server: 189.74.116.11
-  port: 443
-  uuid: 1497941f-cc36-4ac4-af12-dbedefa81738
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: api.mediatropa.cc
 - name: 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   type: vless
   server: 200.96.108.108
@@ -158,24 +149,15 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇺🇸359Mb | DpkgSoft International Limited
+- name: 🇵🇱184Mb | FDCserversnet
   type: vless
-  server: 48.102.134.66
+  server: 189.74.116.11
   port: 443
-  uuid: 3bb9bbf8-3972-4b85-8b8a-7cfa8ac6acb9
+  uuid: 1497941f-cc36-4ac4-af12-dbedefa81738
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nuhaibeb.online
-- name: 🇺🇸165Mb | Unredacted
-  type: vless
-  server: 87.120.106.95
-  port: 443
-  uuid: 22fceaac-aef2-41ad-a131-06bb7919c6f9
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: samoanews.com
+  sni: api.mediatropa.cc
 - name: 🇳🇱87Mb | Digital Hosting Provider
   type: vless
   server: ne2.zovpn.pro
@@ -185,6 +167,15 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: ne2.zovpn.pro
+- name: 🇺🇸359Mb | DpkgSoft International Limited
+  type: vless
+  server: 48.102.134.66
+  port: 443
+  uuid: 3bb9bbf8-3972-4b85-8b8a-7cfa8ac6acb9
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: nuhaibeb.online
 - name: 🇵🇱158Mb | FDCserversnet
   type: vless
   server: api.mediatropa.cc
@@ -194,18 +185,18 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: api.mediatropa.cc
-- name: 🇺🇸74Mb | Interserver
+- name: 🇺🇸165Mb | Unredacted
   type: vless
-  server: 45.89.105.218
+  server: 87.120.106.95
   port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 22fceaac-aef2-41ad-a131-06bb7919c6f9
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: e293c7t.us3.h1clayd.click
-- name: 🇺🇸73Mb | Interserver
+  sni: samoanews.com
+- name: 🇺🇸74Mb | Interserver
   type: vless
-  server: e293c7t.us3.h1clayd.click
+  server: 45.89.105.218
   port: 443
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
@@ -221,6 +212,15 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: b005aet.us13.h1clayd.click
+- name: 🇺🇸73Mb | Interserver
+  type: vless
+  server: e293c7t.us3.h1clayd.click
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: e293c7t.us3.h1clayd.click
 - name: 🇹🇷68Mb | Netlen Internet Hizmetleri Sti
   type: vless
   server: b2f3fet.tr2.h1clayd.click
@@ -234,25 +234,25 @@ proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇸🇬105Mb | Akamai Connected Cloud
   - 🇩🇪180Mb | Ultahost
-  - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇸🇬103Mb | EN Technologies Pte
+  - 🇸🇬105Mb | Akamai Connected Cloud
+  - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇩🇪64Mb | Ilia Baikov
   - 🇫🇷193Mb | OVH SAS
   - 🇩🇪272Mb | OVH SAS
   - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
   - 🇱🇺65Mb | G-Core Labs
-  - 🇵🇱184Mb | FDCserversnet
   - 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   - 🇫🇷103Mb | OVH SAS
-  - 🇺🇸359Mb | DpkgSoft International Limited
-  - 🇺🇸165Mb | Unredacted
+  - 🇵🇱184Mb | FDCserversnet
   - 🇳🇱87Mb | Digital Hosting Provider
+  - 🇺🇸359Mb | DpkgSoft International Limited
   - 🇵🇱158Mb | FDCserversnet
+  - 🇺🇸165Mb | Unredacted
   - 🇺🇸74Mb | Interserver
-  - 🇺🇸73Mb | Interserver
   - 🇺🇸74Mb | Interserver (2)
+  - 🇺🇸73Mb | Interserver
   - 🇹🇷68Mb | Netlen Internet Hizmetleri Sti
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -260,25 +260,25 @@ proxy-groups:
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇸🇬105Mb | Akamai Connected Cloud
   - 🇩🇪180Mb | Ultahost
-  - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇸🇬103Mb | EN Technologies Pte
+  - 🇸🇬105Mb | Akamai Connected Cloud
+  - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇩🇪64Mb | Ilia Baikov
   - 🇫🇷193Mb | OVH SAS
   - 🇩🇪272Mb | OVH SAS
   - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
   - 🇱🇺65Mb | G-Core Labs
-  - 🇵🇱184Mb | FDCserversnet
   - 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   - 🇫🇷103Mb | OVH SAS
-  - 🇺🇸359Mb | DpkgSoft International Limited
-  - 🇺🇸165Mb | Unredacted
+  - 🇵🇱184Mb | FDCserversnet
   - 🇳🇱87Mb | Digital Hosting Provider
+  - 🇺🇸359Mb | DpkgSoft International Limited
   - 🇵🇱158Mb | FDCserversnet
+  - 🇺🇸165Mb | Unredacted
   - 🇺🇸74Mb | Interserver
-  - 🇺🇸73Mb | Interserver
   - 🇺🇸74Mb | Interserver (2)
+  - 🇺🇸73Mb | Interserver
   - 🇹🇷68Mb | Netlen Internet Hizmetleri Sti
 rules:
 - MATCH,🌍 Прокси
