@@ -1,37 +1,9 @@
-# Обновлено: 2026-12-01 03:27 UTC
+# Обновлено: 2026-12-01 21:48 UTC
 # Всего в источнике: 22
 # Живых серверов: 19
 # Источник: 26.txt
 
 proxies:
-- name: 🇸🇬103Mb | EN Technologies Pte
-  type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg-vless-ws.bypass.id
-- name: 🇸🇬105Mb | Akamai Connected Cloud
-  type: vless
-  server: 199.181.197.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: speed.dulacloud.store
-  network: ws
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
 - name: 🇩🇪180Mb | Ultahost
   type: vless
   server: 45.135.235.255
@@ -47,6 +19,34 @@ proxies:
     path: /
     headers:
       Host: worker3.jegakey970.workers.dev
+- name: 🇸🇬105Mb | Akamai Connected Cloud
+  type: vless
+  server: 199.181.197.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: speed.dulacloud.store
+  network: ws
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
+- name: 🇸🇬103Mb | EN Technologies Pte
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
 - name: 🇸🇬76Mb | Akamai Connected Cloud
   type: vless
   server: 141.11.202.7
@@ -107,15 +107,6 @@ proxies:
     path: /wss?ed=2048
     headers:
       Host: d38jfrf4cbzjhw.cloudfront.net
-- name: 🇱🇺65Mb | G-Core Labs
-  type: vless
-  server: 5.252.26.141
-  port: 443
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: wargaming.net
 - name: 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   type: vless
   server: 200.96.108.108
@@ -134,15 +125,15 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: api.mediatropa.cc
-- name: 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+- name: 🇱🇺65Mb | G-Core Labs
   type: vless
-  server: 170.168.43.28
+  server: 5.252.26.141
   port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: betmenvpn.store
+  sni: wargaming.net
 - name: 🇫🇷103Mb | OVH SAS
   type: vless
   server: 108.158.198.2
@@ -158,15 +149,6 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇺🇸165Mb | Unredacted
-  type: vless
-  server: 87.120.106.95
-  port: 443
-  uuid: 22fceaac-aef2-41ad-a131-06bb7919c6f9
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: samoanews.com
 - name: 🇺🇸359Mb | DpkgSoft International Limited
   type: vless
   server: 48.102.134.66
@@ -176,6 +158,24 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: nuhaibeb.online
+- name: 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+  type: vless
+  server: 170.168.43.28
+  port: 443
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: betmenvpn.store
+- name: 🇺🇸165Mb | Unredacted
+  type: vless
+  server: 87.120.106.95
+  port: 443
+  uuid: 22fceaac-aef2-41ad-a131-06bb7919c6f9
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: samoanews.com
 - name: 🇳🇱87Mb | Digital Hosting Provider
   type: vless
   server: ne2.zovpn.pro
@@ -225,20 +225,20 @@ proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇸🇬103Mb | EN Technologies Pte
-  - 🇸🇬105Mb | Akamai Connected Cloud
   - 🇩🇪180Mb | Ultahost
+  - 🇸🇬105Mb | Akamai Connected Cloud
+  - 🇸🇬103Mb | EN Technologies Pte
   - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇩🇪64Mb | Ilia Baikov
   - 🇫🇷193Mb | OVH SAS
   - 🇩🇪272Mb | OVH SAS
-  - 🇱🇺65Mb | G-Core Labs
   - 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   - 🇵🇱184Mb | FDCserversnet
-  - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+  - 🇱🇺65Mb | G-Core Labs
   - 🇫🇷103Mb | OVH SAS
-  - 🇺🇸165Mb | Unredacted
   - 🇺🇸359Mb | DpkgSoft International Limited
+  - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+  - 🇺🇸165Mb | Unredacted
   - 🇳🇱87Mb | Digital Hosting Provider
   - 🇺🇸74Mb | Interserver
   - 🇵🇱158Mb | FDCserversnet
@@ -250,20 +250,20 @@ proxy-groups:
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇸🇬103Mb | EN Technologies Pte
-  - 🇸🇬105Mb | Akamai Connected Cloud
   - 🇩🇪180Mb | Ultahost
+  - 🇸🇬105Mb | Akamai Connected Cloud
+  - 🇸🇬103Mb | EN Technologies Pte
   - 🇸🇬76Mb | Akamai Connected Cloud
   - 🇩🇪64Mb | Ilia Baikov
   - 🇫🇷193Mb | OVH SAS
   - 🇩🇪272Mb | OVH SAS
-  - 🇱🇺65Mb | G-Core Labs
   - 🇩🇪72Mb | Salimgareyev Vladislav Pavlovich
   - 🇵🇱184Mb | FDCserversnet
-  - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+  - 🇱🇺65Mb | G-Core Labs
   - 🇫🇷103Mb | OVH SAS
-  - 🇺🇸165Mb | Unredacted
   - 🇺🇸359Mb | DpkgSoft International Limited
+  - 🇧🇬72Mb | Ivanov Vitaliy Sergeevich
+  - 🇺🇸165Mb | Unredacted
   - 🇳🇱87Mb | Digital Hosting Provider
   - 🇺🇸74Mb | Interserver
   - 🇵🇱158Mb | FDCserversnet
