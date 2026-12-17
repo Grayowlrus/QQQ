@@ -1,82 +1,73 @@
-# Обновлено: 2026-12-17 18:47 UTC
+# Обновлено: 2026-12-17 22:38 UTC
 # Всего в источнике: 13
 # Живых серверов: 13
 # Источник: 26.txt
 
 proxies:
-- name: 🇺🇸124Mb | GTHost
+- name: 🇳🇱93Mb | NovoServe
   type: vless
-  server: 173.232.182.160
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 144.31.173.195
+  port: 8443
+  uuid: a10e0042-a39a-4deb-a0aa-dd75a73886a4
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cloudflare.com
-- name: 🇺🇸125Mb | NTT America
+  sni: ligastavok.ru
+- name: 🇦🇪83Mb | M247 Europe SRL
   type: vless
-  server: 107.148.153.199
+  server: 18.66.102.11
   port: 443
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: v1-dy.ixigua.com
-- name: 🇱🇺239Mb | GSL Networks Pty
+  tls: true
+  sni: d1qgbph83a8fw2.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d1qgbph83a8fw2.cloudfront.net
+- name: 🇳🇱167Mb | RoyaleHosting
   type: vless
-  server: 158.173.198.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: user1.appstop.link
+  port: 8443
+  uuid: db9f5fea-f089-4cba-8c14-c0ad84e12d5e
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cloudflare.com
-- name: 🇩🇪143Mb | GTHost
+  sni: user1.appstop.link
+  network: grpc
+  grpc-opts:
+    grpc-service-name: stats
+- name: 🇪🇪51Mb | H1cloud
   type: vless
-  server: 151.242.31.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇪🇪323Mb | GSL Networks Pty
-  type: vless
-  server: 158.173.197.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇮🇸142Mb | GSL Networks Pty
-  type: vless
-  server: 158.173.199.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇳🇱79Mb | Servers Tech Fzco
-  type: vless
-  server: 95.213.253.181
+  server: 79.182.72.21
   port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  uuid: ab4e7f4b-ea76-4d2d-b1f9-646e8f3ea4f0
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nemicro775.digritallol.com
-- name: 🇳🇱171Mb | Servers Tech Fzco
+  sni: www.j-wave.co.jp
+- name: 🇸🇪186Mb | Node Host Limited
   type: vless
-  server: 95.213.253.184
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  server: sweden-6991465790.banovano.space
+  port: 8443
+  uuid: b8446446-6b08-4f58-af50-fb085bd9fc6c
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nemicro777.digritallol.com
-- name: 🇩🇪56Mb | Ultahost
+  sni: sweden-6991465790.banovano.space
+- name: 🇵🇱117Mb | MEVSPACE sp z oo
+  type: vless
+  server: pl9.h1cloud.net
+  port: 25945
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn-pl.floweb.club
+- name: 🇩🇪53Mb | Ultahost
   type: vless
   server: 84.200.193.80
   port: 443
@@ -88,77 +79,105 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇳🇱158Mb | Servers Tech Fzco
+- name: 🇳🇱275Mb | NovoServe
   type: vless
-  server: 5.188.72.85
+  server: sub-edge-07-1g.whitenw.net
+  port: 20004
+  uuid: a10e0042-a39a-4deb-a0aa-dd75a73886a4
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ligastavok.ru
+- name: 🇺🇸114Mb | Interserver
+  type: vless
+  server: 109.66.98.115
+  port: 25336
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn-us.floweb.club
+  network: grpc
+  grpc-opts:
+    grpc-service-name: assets
+- name: 🇩🇪267Mb | WCLOUD
+  type: vless
+  server: cli3072.de2-vk6.wcloud.su
   port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nenode729.lkfnvflknsdn.com
-- name: 🇩🇪58Mb | Grachev Andrey Vladimirovich
+  sni: cli3072.de2-vk6.wcloud.su
+- name: 🇺🇸92Mb | FDCserversnet
   type: vless
-  server: e3lobcdp.edgecdn.pro
+  server: polderstream.top
   port: 443
-  uuid: cf2bc205-93c8-4243-bbdb-a6509e9ff9a1
+  uuid: 678b66ba-feca-43d1-9e1e-fdfe6b178ba0
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: 1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid
-- name: 🇫🇮107Mb | Global Connectivity Solutions Llp
+  tls: true
+  sni: polderstream.top
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3e99d50d5740985d
+- name: 🇺🇸133Mb | FDCserversnet
   type: vless
-  server: fl01.oasisv.su
+  server: alderport.top
   port: 443
-  uuid: 577f3485-6bed-4948-87e2-a4a0478c0476
+  uuid: 678b66ba-feca-43d1-9e1e-fdfe6b178ba0
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: fl01.oasisv.su
-- name: 🇺🇸81Mb | Interserver
+  sni: alderport.top
+- name: 🇳🇱103Mb | Global Connectivity Solutions Llp
   type: vless
-  server: cdn-usa.peregrine-sub.net
-  port: 25323
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn-usa.peregrine-sub.net
+  sni: 15b171g.nl7.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇺🇸124Mb | GTHost
-  - 🇺🇸125Mb | NTT America
-  - 🇱🇺239Mb | GSL Networks Pty
-  - 🇩🇪143Mb | GTHost
-  - 🇪🇪323Mb | GSL Networks Pty
-  - 🇮🇸142Mb | GSL Networks Pty
-  - 🇳🇱79Mb | Servers Tech Fzco
-  - 🇳🇱171Mb | Servers Tech Fzco
-  - 🇩🇪56Mb | Ultahost
-  - 🇳🇱158Mb | Servers Tech Fzco
-  - 🇩🇪58Mb | Grachev Andrey Vladimirovich
-  - 🇫🇮107Mb | Global Connectivity Solutions Llp
-  - 🇺🇸81Mb | Interserver
+  - 🇳🇱93Mb | NovoServe
+  - 🇦🇪83Mb | M247 Europe SRL
+  - 🇳🇱167Mb | RoyaleHosting
+  - 🇪🇪51Mb | H1cloud
+  - 🇸🇪186Mb | Node Host Limited
+  - 🇵🇱117Mb | MEVSPACE sp z oo
+  - 🇩🇪53Mb | Ultahost
+  - 🇳🇱275Mb | NovoServe
+  - 🇺🇸114Mb | Interserver
+  - 🇩🇪267Mb | WCLOUD
+  - 🇺🇸92Mb | FDCserversnet
+  - 🇺🇸133Mb | FDCserversnet
+  - 🇳🇱103Mb | Global Connectivity Solutions Llp
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇺🇸124Mb | GTHost
-  - 🇺🇸125Mb | NTT America
-  - 🇱🇺239Mb | GSL Networks Pty
-  - 🇩🇪143Mb | GTHost
-  - 🇪🇪323Mb | GSL Networks Pty
-  - 🇮🇸142Mb | GSL Networks Pty
-  - 🇳🇱79Mb | Servers Tech Fzco
-  - 🇳🇱171Mb | Servers Tech Fzco
-  - 🇩🇪56Mb | Ultahost
-  - 🇳🇱158Mb | Servers Tech Fzco
-  - 🇩🇪58Mb | Grachev Andrey Vladimirovich
-  - 🇫🇮107Mb | Global Connectivity Solutions Llp
-  - 🇺🇸81Mb | Interserver
+  - 🇳🇱93Mb | NovoServe
+  - 🇦🇪83Mb | M247 Europe SRL
+  - 🇳🇱167Mb | RoyaleHosting
+  - 🇪🇪51Mb | H1cloud
+  - 🇸🇪186Mb | Node Host Limited
+  - 🇵🇱117Mb | MEVSPACE sp z oo
+  - 🇩🇪53Mb | Ultahost
+  - 🇳🇱275Mb | NovoServe
+  - 🇺🇸114Mb | Interserver
+  - 🇩🇪267Mb | WCLOUD
+  - 🇺🇸92Mb | FDCserversnet
+  - 🇺🇸133Mb | FDCserversnet
+  - 🇳🇱103Mb | Global Connectivity Solutions Llp
 rules:
 - MATCH,🌍 Прокси
