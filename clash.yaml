@@ -1,29 +1,75 @@
-# Обновлено: 2026-12-19 20:47 UTC
-# Всего в источнике: 10
-# Живых серверов: 10
+# Обновлено: 2026-12-19 23:40 UTC
+# Всего в источнике: 28
+# Живых серверов: 27
 # Источник: 26.txt
 
 proxies:
-- name: 🇺🇸267Mb | FDCserversnet
+- name: 🇺🇸142Mb | Newserverlife
   type: vless
-  server: 50.7.169.245
+  server: 38.107.237.97
   port: 443
-  uuid: 3d7b3731-79e9-4c9e-b80e-ea639fdde608
+  uuid: b8f1e6b5-8ae9-4392-8aa8-dbf55d9d83d8
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: anzgopronet.com
+- name: 🇳🇱172Mb | Railway
+  type: vless
+  server: myweb-production-b72f1c6b.up.railway.app
+  port: 443
+  uuid: 7b13dd68-32ad-46f6-8f44-a5d9fdeac871
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: app.streamru9.net
-- name: 🇳🇱199Mb | FDCserversnet
+  sni: myweb-production-b72f1c6b.up.railway.app
+  network: ws
+  ws-opts:
+    path: /api/v2/telemetry/socket/5fba21f9-3eb5-4425-a646-e156ef9e1df2?ed=2560
+    headers:
+      Host: myweb-production-b72f1c6b.up.railway.app
+- name: 🇫🇷103Mb | OVH SAS
   type: vless
-  server: 50.7.92.116
+  server: 48.103.157.91
   port: 443
-  uuid: 3703dc7f-032a-42d6-a430-45c7fb3da996
+  uuid: 5d5b1c06-ba71-4bdc-934d-aacbfc2832b7
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nid.lerogrenta.shop
-- name: 🇳🇱209Mb | Liam Kremer
+  tls: true
+  sni: mama5a.baklajann.ru
+- name: 🇳🇱129Mb | Servers Tech Fzco
+  type: vless
+  server: 5.35.44.167
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: nl6.nfnpx.online
+- name: 🇫🇷134Mb | M247 Europe SRL
+  type: vless
+  server: 38.180.154.151
+  port: 443
+  uuid: 9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: fr2.nfnpx.online
+- name: 🇺🇸202Mb | FDCserversnet
+  type: vless
+  server: 67.159.6.179
+  port: 443
+  uuid: fc54c757-e4dd-4237-b8b4-0094681889b0
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: portal.noordeno.space
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3e99d50d5740985d
+- name: 🇳🇱329Mb | Liam Kremer
   type: vless
   server: 212.46.33.88
   port: 443
@@ -32,105 +78,269 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: slowkd.sadiepinki.com
-- name: 🇨🇭75Mb | Datacamp Limited
+- name: 🇩🇪186Mb | Esimpson
   type: vless
-  server: 82.153.233.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 212.17.225.238
+  port: 443
+  uuid: c0ea8993-24ac-49dd-8478-10639e19dd74
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cloudflare.com
-- name: 🇺🇸82Mb | HostPapa
+  sni: de6.angelsleep9.com
+- name: 🇦🇹275Mb | FDCserversnet
   type: vless
-  server: v4.x99999999x-r.kdns.fr
+  server: 50.7.115.37
   port: 443
-  uuid: d25d259b-44f2-4691-8a87-3edbd8c66312
+  uuid: fc54c757-e4dd-4237-b8b4-0094681889b0
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: donaugrid.top
+- name: 🇫🇷69Mb | OVH SAS
+  type: vless
+  server: 213.152.171.12
+  port: 30001
+  uuid: 5d5b1c06-ba71-4bdc-934d-aacbfc2832b7
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: v4.x99999999x-r.kdns.fr
-- name: 🇳🇱52Mb | Moskalev Georgiy
+  sni: mama7a.baklajann.ru
+- name: 🇫🇷75Mb | OVH SAS
   type: vless
-  server: 48.103.233.77
-  port: 8445
-  uuid: 4870801f-001f-4dce-a088-5391a6bbf27c
+  server: 188.95.52.5
+  port: 30004
+  uuid: 5d5b1c06-ba71-4bdc-934d-aacbfc2832b7
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: nl.msqsub.org
+  tls: true
+  sni: mama6a.baklajann.ru
+- name: 🇩🇪138Mb | Fornex Hosting SL
+  type: vless
+  server: 212.233.90.107
+  port: 443
+  uuid: 7391251d-3794-4065-bdb1-45a731bcd38a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.amd.com
+- name: 🇹🇷56Mb | AltunHOST
+  type: vless
+  server: 5.175.136.44
+  port: 443
+  uuid: 474782bd-2aa0-4657-be18-c0ad6e8154ee
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: homeindigo.comparecarprices.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: homeindigo.comparecarprices.org
+- name: 🇵🇱156Mb | MEVSPACE sp z oo
+  type: vless
+  server: pl9.h1cloud.net
+  port: 25945
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn-pl.floweb.club
+- name: 🇰🇿180Mb | G-Core Labs
+  type: vless
+  server: 85.198.66.15
+  port: 243
+  uuid: c0625d50-cfb7-4e21-9d58-67dd41c48d65
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: luxe.warsa.site
+- name: 🇩🇪181Mb | Astra Networks
+  type: vless
+  server: 79.182.72.97
+  port: 443
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: d3c3bdt.de38.lindqvist.icu
+- name: 🇹🇷158Mb | Netlen Internet Hizmetleri Sti
+  type: vless
+  server: pnl.tiop.site
+  port: 8080
+  uuid: 7d136cb1-7132-422b-9e2b-22891d0159e3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: beta.www.cloudflare.com
+- name: 🇹🇷161Mb | Netlen Internet Hizmetleri Sti
+  type: vless
+  server: pnl.tiop.site
+  port: 443
+  uuid: 7d136cb1-7132-422b-9e2b-22891d0159e3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: yellowpages.amazon.com
+- name: 🇺🇸66Mb | Interserver
+  type: vless
+  server: 109.66.98.115
+  port: 25336
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn-us.floweb.club
   network: grpc
   grpc-opts:
-    grpc-service-name: nl-01-grpc
-- name: 🇺🇸80Mb | HostPapa
+    grpc-service-name: assets
+- name: 🇨🇭91Mb | WCLOUD
   type: vless
-  server: u6.y29o.kdns.fr
-  port: 443
-  uuid: d25d259b-44f2-4691-8a87-3edbd8c66312
+  server: cli3211.ch2-dlw31.wcloud.su
+  port: 8443
+  uuid: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: u6.y29o.kdns.fr
-- name: 🇳🇱263Mb | Dund Mc2 Bv
+  sni: cli3211.ch2-dlw31.wcloud.su
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇰🇿74Mb | Fedinyak Sergey Vyacheslavovich
   type: vless
-  server: 109.121.44.141
+  server: 46.8.79.62
   port: 443
-  uuid: 30500817-aaf6-4880-9fe1-3ac9b41bfaa9
+  uuid: bfcd6801-9827-48a6-8e74-712375f075ea
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: s3-m.perecmusic.ru
-- name: 🇺🇸57Mb | HostPapa
+  sni: tent.clubster.org.uk
+- name: 🇰🇿298Mb | Scalaxy
   type: vless
-  server: u2.y29o.kdns.fr
+  server: 38.180.207.237
   port: 443
-  uuid: d25d259b-44f2-4691-8a87-3edbd8c66312
+  uuid: 9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: kz2.nfnpx.online
+- name: 🇩🇪80Mb | dataforest
+  type: vless
+  server: e24a18g.de19.corvelin.icu
+  port: 443
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: e24a18g.de19.corvelin.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 15b333089a87
+- name: 🇩🇪344Mb | Hetzner Online
+  type: vless
+  server: fa4fa90a22.xorvia.ir
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4020-ac34-1aabea0cbe30
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: u2.y29o.kdns.fr
-- name: 🇩🇪130Mb | Takehost Ou
+  sni: caf38x.qevdul.ir
+- name: 🇹🇷56Mb | YottaSrc
   type: vless
-  server: 87.239.135.100
+  server: fa4fa90a22.xorvia.ir
   port: 443
-  uuid: 71215f7b-ae32-4170-ba7f-82b7eb1c924c
+  uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: pl4.google-service765.com
+  sni: rcnlhy.qevdul.ir
+- name: 🇺🇸65Mb | Interserver
+  type: vless
+  server: ce5afbt.us17.tidalnest.shop
+  port: 443
+  uuid: f401a63c-9787-4a65-931b-0a2c150a7fb8
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ce5afbt.us17.tidalnest.shop
+- name: 🇰🇿68Mb | Fedinyak Sergey Vyacheslavovich
+  type: vless
+  server: 46.8.79.62
+  port: 443
+  uuid: 345cb1b7-b96d-4933-8a69-67ad563a0264
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: tent.clubster.org.uk
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇺🇸267Mb | FDCserversnet
-  - 🇳🇱199Mb | FDCserversnet
-  - 🇳🇱209Mb | Liam Kremer
-  - 🇨🇭75Mb | Datacamp Limited
-  - 🇺🇸82Mb | HostPapa
-  - 🇳🇱52Mb | Moskalev Georgiy
-  - 🇺🇸80Mb | HostPapa
-  - 🇳🇱263Mb | Dund Mc2 Bv
-  - 🇺🇸57Mb | HostPapa
-  - 🇩🇪130Mb | Takehost Ou
+  - 🇺🇸142Mb | Newserverlife
+  - 🇳🇱172Mb | Railway
+  - 🇫🇷103Mb | OVH SAS
+  - 🇳🇱129Mb | Servers Tech Fzco
+  - 🇫🇷134Mb | M247 Europe SRL
+  - 🇺🇸202Mb | FDCserversnet
+  - 🇳🇱329Mb | Liam Kremer
+  - 🇩🇪186Mb | Esimpson
+  - 🇦🇹275Mb | FDCserversnet
+  - 🇫🇷69Mb | OVH SAS
+  - 🇫🇷75Mb | OVH SAS
+  - 🇩🇪138Mb | Fornex Hosting SL
+  - 🇹🇷56Mb | AltunHOST
+  - 🇵🇱156Mb | MEVSPACE sp z oo
+  - 🇰🇿180Mb | G-Core Labs
+  - 🇩🇪181Mb | Astra Networks
+  - 🇹🇷158Mb | Netlen Internet Hizmetleri Sti
+  - 🇹🇷161Mb | Netlen Internet Hizmetleri Sti
+  - 🇺🇸66Mb | Interserver
+  - 🇨🇭91Mb | WCLOUD
+  - 🇰🇿74Mb | Fedinyak Sergey Vyacheslavovich
+  - 🇰🇿298Mb | Scalaxy
+  - 🇩🇪80Mb | dataforest
+  - 🇩🇪344Mb | Hetzner Online
+  - 🇹🇷56Mb | YottaSrc
+  - 🇺🇸65Mb | Interserver
+  - 🇰🇿68Mb | Fedinyak Sergey Vyacheslavovich
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇺🇸267Mb | FDCserversnet
-  - 🇳🇱199Mb | FDCserversnet
-  - 🇳🇱209Mb | Liam Kremer
-  - 🇨🇭75Mb | Datacamp Limited
-  - 🇺🇸82Mb | HostPapa
-  - 🇳🇱52Mb | Moskalev Georgiy
-  - 🇺🇸80Mb | HostPapa
-  - 🇳🇱263Mb | Dund Mc2 Bv
-  - 🇺🇸57Mb | HostPapa
-  - 🇩🇪130Mb | Takehost Ou
+  - 🇺🇸142Mb | Newserverlife
+  - 🇳🇱172Mb | Railway
+  - 🇫🇷103Mb | OVH SAS
+  - 🇳🇱129Mb | Servers Tech Fzco
+  - 🇫🇷134Mb | M247 Europe SRL
+  - 🇺🇸202Mb | FDCserversnet
+  - 🇳🇱329Mb | Liam Kremer
+  - 🇩🇪186Mb | Esimpson
+  - 🇦🇹275Mb | FDCserversnet
+  - 🇫🇷69Mb | OVH SAS
+  - 🇫🇷75Mb | OVH SAS
+  - 🇩🇪138Mb | Fornex Hosting SL
+  - 🇹🇷56Mb | AltunHOST
+  - 🇵🇱156Mb | MEVSPACE sp z oo
+  - 🇰🇿180Mb | G-Core Labs
+  - 🇩🇪181Mb | Astra Networks
+  - 🇹🇷158Mb | Netlen Internet Hizmetleri Sti
+  - 🇹🇷161Mb | Netlen Internet Hizmetleri Sti
+  - 🇺🇸66Mb | Interserver
+  - 🇨🇭91Mb | WCLOUD
+  - 🇰🇿74Mb | Fedinyak Sergey Vyacheslavovich
+  - 🇰🇿298Mb | Scalaxy
+  - 🇩🇪80Mb | dataforest
+  - 🇩🇪344Mb | Hetzner Online
+  - 🇹🇷56Mb | YottaSrc
+  - 🇺🇸65Mb | Interserver
+  - 🇰🇿68Mb | Fedinyak Sergey Vyacheslavovich
 rules:
 - MATCH,🌍 Прокси
