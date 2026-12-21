@@ -1,237 +1,112 @@
-# Обновлено: 2026-12-21 08:21 UTC
-# Всего в источнике: 17
-# Живых серверов: 17
+# Обновлено: 2026-12-21 18:03 UTC
+# Всего в источнике: 9
+# Живых серверов: 8
 # Источник: 26.txt
 
 proxies:
-- name: 🇩🇪142Mb | Fornex Hosting SL
+- name: 🇺🇸132Mb | Google
   type: vless
-  server: 45.135.235.255
+  server: 34.31.250.243
+  port: 49202
+  uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: apple.com
+- name: 🇳🇿249Mb | GSL Networks Pty
+  type: vless
+  server: 177.202.94.1
   port: 443
-  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
+  uuid: de0cd37f-7c0e-4db7-ae44-d79e7f5aa3b1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: 1.1.1.1
+- name: 🇨🇭86Mb | WCLOUD
+  type: vless
+  server: 179.236.128.65
+  port: 443
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cli3096.ch1-6k9.wcloud.su
+- name: 🇦🇱81Mb | WCLOUD
+  type: vless
+  server: 177.202.118.135
+  port: 3388
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: worker3.jegakey970.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.jegakey970.workers.dev
-- name: 🇳🇱177Mb | WAIcore
-  type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: 9f3d27a0-df9a-468d-9889-5dcdcccea6f3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: worker3.daticah6555.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.daticah6555.workers.dev
-- name: 🇩🇪161Mb | Amazoncom
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cexop17836.workers.dev
-- name: 🇩🇪221Mb | Freakhosting
-  type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: 2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: worker3.hiyere5918.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.hiyere5918.workers.dev
-- name: 🇺🇸144Mb | FDCserversnet
-  type: vless
-  server: 163.5.165.5
-  port: 443
-  uuid: f7ade234-fca8-11f1-bac7-2a3e9f04c9c1
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: us1.transitbp2systems.com
-- name: 🇺🇸208Mb | FDCserversnet
-  type: vless
-  server: 163.5.165.4
-  port: 443
-  uuid: 259a6906-fca9-11f1-88fa-a2b4a07782b1
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: us1.transitbp2systems.com
-- name: 🇺🇸121Mb | Akamai Connected Cloud
-  type: vless
-  server: 172.234.228.237
-  port: 443
-  uuid: df29c47f-37f9-43c8-82f6-2915dc738366
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: amp-api-edge.apps.apple.com
-- name: 🇪🇸71Mb | Alex Largman
-  type: vless
-  server: 140.235.169.4
-  port: 8443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cdn.steamstatic.com
+  sni: al3-gi6kb.vpvr4ib84nuv6hdkt.ru
   network: grpc
   grpc-opts:
-    grpc-service-name: TunService
-- name: 🇪🇸81Mb | Alex Largman
+    grpc-service-name: grpc
+- name: 🇺🇸174Mb | WEYRO
   type: vless
-  server: 140.235.169.4
+  server: 185.186.140.201
   port: 443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.steamstatic.com
-- name: 🇮🇱120Mb | PureVoltage Hosting
+  tls: true
+  sni: nl146.tcpdoor.net
+- name: 🇵🇱145Mb | Moskalev Georgiy
   type: vless
-  server: 140.235.169.6
+  server: deti.saratov.cc
   port: 443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
+  uuid: 9eb96d09-4d51-4de5-9f65-ef3654833901
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: download.nvidia.com
-- name: 🇮🇱89Mb | PureVoltage Hosting
+  sni: deti.saratov.cc
+- name: 🇫🇷327Mb | OVH SAS
   type: vless
-  server: 140.235.169.6
-  port: 8443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: download.nvidia.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: TunService
-- name: 🇳🇱266Mb | Forestsnet
-  type: vless
-  server: 45.141.131.43
+  server: app-ss-4.worlds-aii-agents.com
   port: 443
-  uuid: 1c61eb12-9dda-4247-a78c-f12c27dc645a
+  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: b.antizapnet.com
-- name: 🇩🇪58Mb | Astra Networks
+  sni: assets-ss-4.worlds-aii-agents.com
+- name: 🇺🇸209Mb | WEYRO
   type: vless
-  server: 82.24.145.139
+  server: nl146.tcpdoor.net
   port: 443
-  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: e28f6at.de7.corvelin.icu
-- name: 🇬🇧317Mb | Aeza Group
-  type: vless
-  server: 77.221.154.17
-  port: 443
-  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: nl-187-4cqq.oldertown.ru
-- name: 🇩🇪95Mb | Fornex Hosting SL
-  type: vless
-  server: 212.233.90.107
-  port: 443
-  uuid: 7391251d-3794-4065-bdb1-45a731bcd38a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.amd.com
-- name: 🇩🇪80Mb | Astra Networks
-  type: vless
-  server: 2605dax.de7.corvelin.icu
-  port: 443
-  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: 2605dax.de7.corvelin.icu
-- name: 🇩🇪50Mb | Astra Networks
-  type: vless
-  server: d2bd69g.de7.corvelin.icu
-  port: 443
-  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: d2bd69g.de7.corvelin.icu
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c6169bcbcff1
+  tls: true
+  sni: nl146.tcpdoor.net
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇩🇪142Mb | Fornex Hosting SL
-  - 🇳🇱177Mb | WAIcore
-  - 🇩🇪161Mb | Amazoncom
-  - 🇩🇪221Mb | Freakhosting
-  - 🇺🇸144Mb | FDCserversnet
-  - 🇺🇸208Mb | FDCserversnet
-  - 🇺🇸121Mb | Akamai Connected Cloud
-  - 🇪🇸71Mb | Alex Largman
-  - 🇪🇸81Mb | Alex Largman
-  - 🇮🇱120Mb | PureVoltage Hosting
-  - 🇮🇱89Mb | PureVoltage Hosting
-  - 🇳🇱266Mb | Forestsnet
-  - 🇩🇪58Mb | Astra Networks
-  - 🇬🇧317Mb | Aeza Group
-  - 🇩🇪95Mb | Fornex Hosting SL
-  - 🇩🇪80Mb | Astra Networks
-  - 🇩🇪50Mb | Astra Networks
+  - 🇺🇸132Mb | Google
+  - 🇳🇿249Mb | GSL Networks Pty
+  - 🇨🇭86Mb | WCLOUD
+  - 🇦🇱81Mb | WCLOUD
+  - 🇺🇸174Mb | WEYRO
+  - 🇵🇱145Mb | Moskalev Georgiy
+  - 🇫🇷327Mb | OVH SAS
+  - 🇺🇸209Mb | WEYRO
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇩🇪142Mb | Fornex Hosting SL
-  - 🇳🇱177Mb | WAIcore
-  - 🇩🇪161Mb | Amazoncom
-  - 🇩🇪221Mb | Freakhosting
-  - 🇺🇸144Mb | FDCserversnet
-  - 🇺🇸208Mb | FDCserversnet
-  - 🇺🇸121Mb | Akamai Connected Cloud
-  - 🇪🇸71Mb | Alex Largman
-  - 🇪🇸81Mb | Alex Largman
-  - 🇮🇱120Mb | PureVoltage Hosting
-  - 🇮🇱89Mb | PureVoltage Hosting
-  - 🇳🇱266Mb | Forestsnet
-  - 🇩🇪58Mb | Astra Networks
-  - 🇬🇧317Mb | Aeza Group
-  - 🇩🇪95Mb | Fornex Hosting SL
-  - 🇩🇪80Mb | Astra Networks
-  - 🇩🇪50Mb | Astra Networks
+  - 🇺🇸132Mb | Google
+  - 🇳🇿249Mb | GSL Networks Pty
+  - 🇨🇭86Mb | WCLOUD
+  - 🇦🇱81Mb | WCLOUD
+  - 🇺🇸174Mb | WEYRO
+  - 🇵🇱145Mb | Moskalev Georgiy
+  - 🇫🇷327Mb | OVH SAS
+  - 🇺🇸209Mb | WEYRO
 rules:
 - MATCH,🌍 Прокси
