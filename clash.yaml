@@ -1,144 +1,73 @@
-# Обновлено: 2026-12-22 15:11 UTC
-# Всего в источнике: 11
-# Живых серверов: 11
+# Обновлено: 2026-12-22 20:56 UTC
+# Всего в источнике: 5
+# Живых серверов: 5
 # Источник: 26.txt
 
 proxies:
-- name: 🇺🇸55Mb | FDCserversnet
+- name: 🇳🇱152Mb | Datacamp Limited
   type: vless
-  server: 67.159.6.180
-  port: 443
-  uuid: d9ec0b68-2f1d-47c0-9a1f-0d0444755634
+  server: 217.217.212.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: portal.noordeno.space
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇩🇪75Mb | WCLOUD
-  type: vless
-  server: 179.236.128.14
-  port: 443
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cli3281.de1-hk5.wcloud.su
-- name: 🇪🇪187Mb | Hostslim Ou
-  type: vless
-  server: 194.76.114.110
-  port: 443
-  uuid: 938f151f-4906-42be-a462-630575f27c85
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: ee01.importmsk.org
-- name: 🇫🇮68Mb | G-Core Labs
-  type: vless
-  server: 87.242.95.201
-  port: 6003
-  uuid: 1ca6edef-a703-486f-9ebc-e4dbd09d0e64
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: finn.centermass.net
-- name: 🇸🇪108Mb | Akamai Connected Cloud
-  type: vless
-  server: forward.generalireon.com
-  port: 8080
-  uuid: 790ed99b-80a5-186c-9e72-8e51c7f8cbde
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: soft98.ir
-- name: 🇺🇸131Mb | FDCserversnet
+  sni: cloudflare.com
+- name: 🇺🇸204Mb | FDCserversnet
   type: vless
   server: alderport.top
   port: 443
-  uuid: 910f9c9d-a631-4227-bfca-f5cb65501c48
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: alderport.top
-- name: 🇪🇪152Mb | Hostslim Ou
+- name: 🇩🇪115Mb | Ryzehosting
   type: vless
-  server: ee01-a.importmsk.org
-  port: 443
-  uuid: 938f151f-4906-42be-a462-630575f27c85
+  server: iran.linyxfl.site
+  port: 3930
+  uuid: 99ebb324-1ddd-409c-9baf-2b5b4d62e8df
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ee01.importmsk.org
-- name: 🇦🇱107Mb | H1cloud
+  sni: old.www.cloudflare.com
+- name: 🇩🇪55Mb | Hetzner Online
   type: vless
-  server: 3b4fabt.al1.safetunn.shop
-  port: 443
-  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
+  server: dl.tak3.uploadeliasiran01.ir
+  port: 8443
+  uuid: 232949d1-5800-4d4e-b281-031f6bea1a42
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: 3b4fabt.al1.safetunn.shop
-- name: 🇪🇪70Mb | H1cloud
+  sni: www.aparat.com
+- name: 🇹🇷164Mb | BitCommand
   type: vless
-  server: 652d3et.ee5.h1clayd.shop
+  server: b2.subnexus.top
   port: 443
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  uuid: 8c47d544-89e3-42a8-a26a-c6f61ec12dde
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: 652d3et.ee5.h1clayd.shop
-- name: 🇨🇭60Mb | WCLOUD
-  type: vless
-  server: 179.236.128.65
-  port: 443
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cli3096.ch1-6k9.wcloud.su
-- name: 🇹🇷110Mb | WCLOUD
-  type: vless
-  server: cli3056.tr2-bk6.wcloud.su
-  port: 443
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cli3056.tr2-bk6.wcloud.su
+  sni: www.yahoo.com
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇺🇸55Mb | FDCserversnet
-  - 🇩🇪75Mb | WCLOUD
-  - 🇪🇪187Mb | Hostslim Ou
-  - 🇫🇮68Mb | G-Core Labs
-  - 🇸🇪108Mb | Akamai Connected Cloud
-  - 🇺🇸131Mb | FDCserversnet
-  - 🇪🇪152Mb | Hostslim Ou
-  - 🇦🇱107Mb | H1cloud
-  - 🇪🇪70Mb | H1cloud
-  - 🇨🇭60Mb | WCLOUD
-  - 🇹🇷110Mb | WCLOUD
+  - 🇳🇱152Mb | Datacamp Limited
+  - 🇺🇸204Mb | FDCserversnet
+  - 🇩🇪115Mb | Ryzehosting
+  - 🇩🇪55Mb | Hetzner Online
+  - 🇹🇷164Mb | BitCommand
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇺🇸55Mb | FDCserversnet
-  - 🇩🇪75Mb | WCLOUD
-  - 🇪🇪187Mb | Hostslim Ou
-  - 🇫🇮68Mb | G-Core Labs
-  - 🇸🇪108Mb | Akamai Connected Cloud
-  - 🇺🇸131Mb | FDCserversnet
-  - 🇪🇪152Mb | Hostslim Ou
-  - 🇦🇱107Mb | H1cloud
-  - 🇪🇪70Mb | H1cloud
-  - 🇨🇭60Mb | WCLOUD
-  - 🇹🇷110Mb | WCLOUD
+  - 🇳🇱152Mb | Datacamp Limited
+  - 🇺🇸204Mb | FDCserversnet
+  - 🇩🇪115Mb | Ryzehosting
+  - 🇩🇪55Mb | Hetzner Online
+  - 🇹🇷164Mb | BitCommand
 rules:
 - MATCH,🌍 Прокси
