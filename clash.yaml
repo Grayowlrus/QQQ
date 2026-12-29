@@ -1,79 +1,225 @@
-# Обновлено: 2026-12-29 17:01 UTC
-# Всего в источнике: 5
-# Живых серверов: 5
+# Обновлено: 2026-12-29 22:46 UTC
+# Всего в источнике: 16
+# Живых серверов: 16
 # Источник: 26.txt
 
 proxies:
-- name: 🇪🇪110Mb | Andris Jakovlevs
+- name: 🇩🇪170Mb | Hostkey Bv
   type: vless
-  server: 85.198.64.28
+  server: 45.135.235.1
   port: 443
-  uuid: 5fef2cf9-85b0-44fb-a8bb-511700b18b04
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ee.edge.jettunnel.cc
+  tls: true
+  sni: permskiykray.click
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: permskiykray.click
+- name: 🇺🇸163Mb | Amazoncom
+  type: vless
+  server: aws26-31bb.ir-learn.com
+  port: 443
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: aws26-31bb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
+    headers:
+      Host: aws26-31bb.ir-learn.com
+- name: 🇫🇷301Mb | Geniusweer SAS
+  type: vless
+  server: 193.111.124.139
+  port: 443
+  uuid: a9516e9e-dda7-42d0-8e6d-0ec3f0a514d5
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: media.receptnik.com
+- name: 🇮🇹117Mb | GTHost
+  type: vless
+  server: 202.50.253.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🇺🇸301Mb | FDCserversnet
+  type: vless
+  server: gb.puflino.com
+  port: 443
+  uuid: 23692a81-6732-4a36-ba57-1dac59250096
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: gb.slopworks.co.uk
+- name: 🇸🇪104Mb | Takehost Ou
+  type: vless
+  server: 185.229.221.61
+  port: 443
+  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.mediarice.com
+- name: 🇷🇴277Mb | Magit'st Srl
+  type: vless
+  server: 194.242.46.101
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: buchacloud.msemse.ru
+- name: 🇩🇪117Mb | Play2go International Limited
+  type: vless
+  server: 45.146.165.107
+  port: 443
+  uuid: cc762291-9400-426b-893d-c946555e8686
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: sub.veylr.org
+  network: ws
+  ws-opts:
+    path: /api/v2/updates
+    headers:
+      Host: veylr.org
+- name: 🇹🇷198Mb | Turunc Smart Bilgisayar Teknoloji Ve Dis Ticaret Limited Sirketi
+  type: vless
+  server: bg.atlanta-games.com
+  port: 443
+  uuid: 23692a81-6732-4a36-ba57-1dac59250096
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: bg.breezybadger.online
+- name: 🇩🇪241Mb | Hetzner Online
+  type: vless
+  server: ud-fra1.honeycdn.org
+  port: 8443
+  uuid: 8b9ba800-3689-4361-80f3-ce1cecdaef04
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.honeyweb.net
+- name: 🇫🇮145Mb | Hetzner Online
+  type: vless
+  server: ud-hel3.honeycdn.org
+  port: 8443
+  uuid: 8b9ba800-3689-4361-80f3-ce1cecdaef04
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.honeyweb.net
+- name: 🇳🇱290Mb | B2 Net Solutions
+  type: vless
+  server: amer.4x0.ir
+  port: 443
+  uuid: ec1ad754-4ac8-4ed2-af70-2994fa95b1ea
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: amer.4x0.ir
+- name: 🇫🇷249Mb | Geniusweer SAS
+  type: vless
+  server: media.receptnik.com
+  port: 443
+  uuid: a9516e9e-dda7-42d0-8e6d-0ec3f0a514d5
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: media.receptnik.com
   network: grpc
   grpc-opts:
-    grpc-service-name: npam-ee-r2-d2acef55aa5b
-- name: 🇪🇪100Mb | Andris Jakovlevs
+    grpc-service-name: grpc-yandex
+- name: 🇩🇪209Mb | Hetzner Online
   type: vless
-  server: ee.edge.jettunnel.cc
-  port: 443
-  uuid: 5fef2cf9-85b0-44fb-a8bb-511700b18b04
+  server: e6r2tebrkb.shopspeedy.ir
+  port: 250
+  uuid: e29816d2-8ef7-41ee-b40e-db631f58094c
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ee.edge.jettunnel.cc
-  network: grpc
-  grpc-opts:
-    grpc-service-name: npam-ee-r2-d2acef55aa5b
-- name: 🇵🇱197Mb | OVH SAS
+  tls: true
+  sni: Tunde.pasarguardspeed.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: Tunde.pasarguardspeed.ir
+- name: 🇳🇱216Mb | Node Host Limited
   type: vless
-  server: p2tun4.greewebservices.ir
-  port: 2053
-  uuid: ecf027e7-32c3-4f86-8c09-8db9a4380d54
+  server: nodefinland.uukee.xyz
+  port: 8447
+  uuid: ccabc017-f9ab-40af-8d52-ac26bb116e25
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: www.aparat.com
-- name: 🇬🇧105Mb | Global Connectivity Solutions Llp
+  sni: nodefinland.uukee.xyz
+- name: 🇳🇱214Mb | Node Host Limited
   type: vless
-  server: p2tun2.greewebservices.ir
-  port: 2053
-  uuid: ecf027e7-32c3-4f86-8c09-8db9a4380d54
+  server: nodefinland.uukee.xyz
+  port: 8446
+  uuid: ccabc017-f9ab-40af-8d52-ac26bb116e25
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: www.aparat.com
-- name: 🇺🇸61Mb | OVH SAS
-  type: vless
-  server: p2tun5.greewebservices.ir
-  port: 2086
-  uuid: ecf027e7-32c3-4f86-8c09-8db9a4380d54
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.aparat.com
+  sni: nodefinland.uukee.xyz
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇪🇪110Mb | Andris Jakovlevs
-  - 🇪🇪100Mb | Andris Jakovlevs
-  - 🇵🇱197Mb | OVH SAS
-  - 🇬🇧105Mb | Global Connectivity Solutions Llp
-  - 🇺🇸61Mb | OVH SAS
+  - 🇩🇪170Mb | Hostkey Bv
+  - 🇺🇸163Mb | Amazoncom
+  - 🇫🇷301Mb | Geniusweer SAS
+  - 🇮🇹117Mb | GTHost
+  - 🇺🇸301Mb | FDCserversnet
+  - 🇸🇪104Mb | Takehost Ou
+  - 🇷🇴277Mb | Magit'st Srl
+  - 🇩🇪117Mb | Play2go International Limited
+  - 🇹🇷198Mb | Turunc Smart Bilgisayar Teknoloji Ve Dis Ticaret Limited Sirketi
+  - 🇩🇪241Mb | Hetzner Online
+  - 🇫🇮145Mb | Hetzner Online
+  - 🇳🇱290Mb | B2 Net Solutions
+  - 🇫🇷249Mb | Geniusweer SAS
+  - 🇩🇪209Mb | Hetzner Online
+  - 🇳🇱216Mb | Node Host Limited
+  - 🇳🇱214Mb | Node Host Limited
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇪🇪110Mb | Andris Jakovlevs
-  - 🇪🇪100Mb | Andris Jakovlevs
-  - 🇵🇱197Mb | OVH SAS
-  - 🇬🇧105Mb | Global Connectivity Solutions Llp
-  - 🇺🇸61Mb | OVH SAS
+  - 🇩🇪170Mb | Hostkey Bv
+  - 🇺🇸163Mb | Amazoncom
+  - 🇫🇷301Mb | Geniusweer SAS
+  - 🇮🇹117Mb | GTHost
+  - 🇺🇸301Mb | FDCserversnet
+  - 🇸🇪104Mb | Takehost Ou
+  - 🇷🇴277Mb | Magit'st Srl
+  - 🇩🇪117Mb | Play2go International Limited
+  - 🇹🇷198Mb | Turunc Smart Bilgisayar Teknoloji Ve Dis Ticaret Limited Sirketi
+  - 🇩🇪241Mb | Hetzner Online
+  - 🇫🇮145Mb | Hetzner Online
+  - 🇳🇱290Mb | B2 Net Solutions
+  - 🇫🇷249Mb | Geniusweer SAS
+  - 🇩🇪209Mb | Hetzner Online
+  - 🇳🇱216Mb | Node Host Limited
+  - 🇳🇱214Mb | Node Host Limited
 rules:
 - MATCH,🌍 Прокси
