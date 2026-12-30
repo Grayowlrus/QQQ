@@ -1,157 +1,58 @@
-# Обновлено: 2026-12-30 11:01 UTC
-# Всего в источнике: 12
-# Живых серверов: 12
+# Обновлено: 2026-12-30 18:37 UTC
+# Всего в источнике: 3
+# Живых серверов: 3
 # Источник: 26.txt
 
 proxies:
-- name: 🇳🇱319Mb | Forestsnet
+- name: 🇵🇱241Mb | NUXOA
   type: vless
-  server: 45.94.36.172
+  server: club.schoolpanel.sbs
   port: 443
-  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  uuid: 1fe0291e-144e-4a5e-abf7-939deec46a63
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: mapleloom.hobbybroken.com
-- name: 🇳🇿308Mb | GSL Networks Pty
+  sni: club.schoolpanel.sbs
+- name: 🇺🇸53Mb | Hetzner Online
   type: vless
-  server: gdd-uk.ok-habits.xyz
+  server: up.code-academy.ir
   port: 443
-  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: 1.1.1.1
-- name: 🇺🇸65Mb | AntiDDoS Networks
-  type: vless
-  server: 2.27.7.74
-  port: 443
-  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: nl2.jokervpn.space
-- name: 🇳🇱128Mb | Orion Network Limited
-  type: vless
-  server: gol.vmagnum.win
-  port: 8443
-  uuid: 7bfb92ce-640a-409b-b635-ac3ba2b33126
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: api-v2.wezen.stream
-- name: 🇮🇶113Mb | WAIcore
-  type: vless
-  server: 95.85.232.84
-  port: 2096
-  uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.apple.com
-- name: 🇳🇱205Mb | ExpressHost
-  type: vless
-  server: 138.124.113.132
-  port: 443
-  uuid: 55182735-a583-43ea-b665-7cfe22de826d
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: orange.brutalnode.site
-- name: 🇵🇱203Mb | Kochedykov Egor Aleksandrovich
-  type: vless
-  server: 177.3.252.249
-  port: 8443
-  uuid: 86c6940b-a867-4c12-99ee-81170bae34e9
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: hub.zadonat.net
-- name: 🇩🇪435Mb | dataforest
-  type: vless
-  server: 168.113.142.114
-  port: 9443
-  uuid: ad1b77bf-b9d2-4d2b-9f50-e3a1670d1744
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: avoro104.maxleshax.icu
-- name: 🇩🇪90Mb | dataforest
-  type: vless
-  server: 168.113.142.114
-  port: 443
-  uuid: ad1b77bf-b9d2-4d2b-9f50-e3a1670d1744
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: avoro18534.maxleshax.icu
-- name: 🇩🇪64Mb | Hetzner Online
-  type: vless
-  server: ud-fra5.honeycdn.org
-  port: 8443
-  uuid: 3e8d5d09-fe9d-4dc9-813f-4bea24ebc4b1
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.honeyweb.net
-- name: 🇫🇮61Mb | Hetzner Online
-  type: vless
-  server: ud-hel3.honeycdn.org
-  port: 8443
-  uuid: 3e8d5d09-fe9d-4dc9-813f-4bea24ebc4b1
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.honeyweb.net
-- name: 🇩🇪72Mb | Play2go International Limited
-  type: vless
-  server: sub2.veylr.org
-  port: 8443
-  uuid: cc762291-9400-426b-893d-c946555e8686
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: sub2.veylr.org
+  sni: up.code-academy.ir
   network: ws
   ws-opts:
-    path: /api/v2/updates
+    path: /
     headers:
-      Host: veylr.org
+      Host: up.code-academy.ir
+- name: 🇫🇮173Mb | Hetzner Online
+  type: vless
+  server: fi1.preghost.ir
+  port: 443
+  uuid: 92255cf4-7abf-4b2d-90d7-259aaf97f70e
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: fi.darkvpn.info
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇳🇱319Mb | Forestsnet
-  - 🇳🇿308Mb | GSL Networks Pty
-  - 🇺🇸65Mb | AntiDDoS Networks
-  - 🇳🇱128Mb | Orion Network Limited
-  - 🇮🇶113Mb | WAIcore
-  - 🇳🇱205Mb | ExpressHost
-  - 🇵🇱203Mb | Kochedykov Egor Aleksandrovich
-  - 🇩🇪435Mb | dataforest
-  - 🇩🇪90Mb | dataforest
-  - 🇩🇪64Mb | Hetzner Online
-  - 🇫🇮61Mb | Hetzner Online
-  - 🇩🇪72Mb | Play2go International Limited
+  - 🇵🇱241Mb | NUXOA
+  - 🇺🇸53Mb | Hetzner Online
+  - 🇫🇮173Mb | Hetzner Online
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇳🇱319Mb | Forestsnet
-  - 🇳🇿308Mb | GSL Networks Pty
-  - 🇺🇸65Mb | AntiDDoS Networks
-  - 🇳🇱128Mb | Orion Network Limited
-  - 🇮🇶113Mb | WAIcore
-  - 🇳🇱205Mb | ExpressHost
-  - 🇵🇱203Mb | Kochedykov Egor Aleksandrovich
-  - 🇩🇪435Mb | dataforest
-  - 🇩🇪90Mb | dataforest
-  - 🇩🇪64Mb | Hetzner Online
-  - 🇫🇮61Mb | Hetzner Online
-  - 🇩🇪72Mb | Play2go International Limited
+  - 🇵🇱241Mb | NUXOA
+  - 🇺🇸53Mb | Hetzner Online
+  - 🇫🇮173Mb | Hetzner Online
 rules:
 - MATCH,🌍 Прокси
