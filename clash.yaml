@@ -1,69 +1,47 @@
-# Обновлено: 2027-01-02 11:00 UTC
-# Всего в источнике: 4
-# Живых серверов: 4
+# Обновлено: 2027-01-02 17:29 UTC
+# Всего в источнике: 3
+# Живых серверов: 2
 # Источник: 26.txt
 
 proxies:
-- name: 🇸🇬160Mb | Akamai Connected Cloud
+- name: 🇩🇪325Mb | Takehost Ou
   type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  server: teleh.private-networks-zk.com
+  port: 443
+  uuid: cd8b6707-9cd9-49e6-8091-281288e3555a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.ozon.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ads.x5.ru
+- name: 🇸🇨209Mb | Orion Network Limited
+  type: vless
+  server: lta.successpay.top
+  port: 443
+  uuid: 28c7433b-f617-461f-b534-879ea3dd5602
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🇬🇧119Mb | Akenai Products
-  type: vless
-  server: 31.76.39.13
-  port: 443
-  uuid: 90f65f51-2291-467e-a65d-d053ad85419e
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: uk.newvolna.net
-- name: 🇳🇱346Mb | ESTOXY OU
-  type: vless
-  server: 37.49.229.54
-  port: 443
-  uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: media.rustle.vip
-- name: 🇪🇪109Mb | ESTOXY OU
-  type: vless
-  server: 46.8.210.76
-  port: 14443
-  uuid: dcff7fd3-2689-4f21-96a9-98479cf2b1e3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: gate.quota-ai.net
+  sni: lta.successpay.top
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpclv1086a99489
 proxy-groups:
 - name: 🚀 Авто-выбор
   type: url-test
   proxies:
-  - 🇸🇬160Mb | Akamai Connected Cloud
-  - 🇬🇧119Mb | Akenai Products
-  - 🇳🇱346Mb | ESTOXY OU
-  - 🇪🇪109Mb | ESTOXY OU
+  - 🇩🇪325Mb | Takehost Ou
+  - 🇸🇨209Mb | Orion Network Limited
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
   type: select
   proxies:
   - 🚀 Авто-выбор
-  - 🇸🇬160Mb | Akamai Connected Cloud
-  - 🇬🇧119Mb | Akenai Products
-  - 🇳🇱346Mb | ESTOXY OU
-  - 🇪🇪109Mb | ESTOXY OU
+  - 🇩🇪325Mb | Takehost Ou
+  - 🇸🇨209Mb | Orion Network Limited
 rules:
 - MATCH,🌍 Прокси
